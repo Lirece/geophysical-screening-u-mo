@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software and the version you used."
+type: software
+title: "Spatial validation of geophysical screening for uranium and molybdenum"
+authors:
+  - given-names: "Yuanzhe"
+    family-names: "Wu"
+    orcid: "https://orcid.org/0000-0001-7380-2299"
+version: "3.0.0"
+repository-code: "https://github.com/Lirece/geophysical-screening-u-mo"
+license-url: "https://github.com/Lirece/geophysical-screening-u-mo/blob/v3.0.0/LICENSE"
+abstract: "Code for spatial validation of geophysical screening for uranium and molybdenum enrichment in coal-bearing strata. The example data are simulated."
+keywords:
+  - geophysics
+  - spatial validation
+  - coal
+  - uranium
+  - molybdenum

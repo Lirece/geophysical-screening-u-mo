@@ -1,0 +1,52 @@
+Non-Commercial Academic Research License
+Version 1.0
+
+Software: Spatial validation of geophysical screening for uranium and molybdenum
+Software author: Yuanzhe Wu (https://orcid.org/0000-0001-7380-2299)
+Repository: https://github.com/Lirece/geophysical-screening-u-mo
+
+1. Scope and permission
+
+The rights holders grant you a worldwide, non-exclusive, royalty-free license
+to use, copy, study, modify and redistribute the original source code,
+documentation and simulated example data supplied in this repository (the
+"Materials") solely for non-commercial academic research, including scholarly
+verification, peer review, reproduction of methods and related non-commercial
+teaching, subject to the conditions below. You may publish scholarly findings
+from these permitted activities, including in journals operated by commercial
+publishers.
+
+2. Attribution and redistribution
+
+Keep this license, the original author credit and any copyright notices in all
+copies and distributions of the Materials or substantial portions of them.
+Clearly identify any modifications and their dates. Distribute original and
+modified Materials only under these same terms, retaining the restriction on
+commercial use. Do not imply endorsement of a modified version by the original
+author or rights holders. Cite the software and version in scholarly works
+that use the Materials, following CITATION.cff or an equivalent citation style.
+
+3. Commercial use
+
+This license does not authorize use directed toward commercial advantage
+or monetary compensation, including sale or licensing for a fee, integration
+into a commercial product, paid exploration or consulting services, or
+internal commercial operations. Such use requires separate prior written
+permission from the applicable rights holders. Academic affiliation alone
+does not make a commercial project eligible.
+
+4. Other rights
+
+Third-party components, dependencies and pretrained weights remain subject
+to their own terms. No rights to the original study measurements, individual
+validation assignments or other unpublished data are granted. All rights not
+expressly granted are reserved. Nothing in this license limits rights granted
+independently by law or the hosting platform's terms.
+
+5. Disclaimer
+
+The Materials are provided "as is", without warranty of any kind, express or
+implied, including fitness for a particular purpose, accuracy, merchantability
+or non-infringement. To the extent permitted by law, the authors and rights
+holders are not liable for claims or damages arising from the Materials or
+their use.
